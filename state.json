@@ -1601,12 +1601,12 @@
       "type": "Partner, balcony"
     },
     "3345": {
-      "date": "2027-01-01",
+      "date": "2029-01-01",
       "link": "https://scs.onboarding.reos.software/contract/8f24e9ecc8cd49c69b8836005f44bc0e/register",
       "location": "Wilhelmstraße",
       "rent": "755.50",
       "size": "44.51",
-      "status": "soon",
+      "status": "taken",
       "title": "4/ 420",
       "type": "Partner, balcony"
     },
